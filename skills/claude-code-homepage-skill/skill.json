@@ -1,0 +1,18 @@
+{
+  "name": "claude-code-homepage-skill",
+  "version": "1.0.0",
+  "target": "Claude Code",
+  "description": "Claude Code용 Inspect→Plan→Build→Verify→Repair 워크플로 기반 홈페이지 제작 스킬",
+  "language": "ko",
+  "tags": [
+    "homepage",
+    "landing-page",
+    "agent",
+    "validation-loop",
+    "autonomous-workflow"
+  ],
+  "entry": "SKILL.md",
+  "start_prompt": "START_PROMPT.md",
+  "defaults": "DEFAULTS.md",
+  "validation_harness": "VALIDATION_HARNESS.md"
+}

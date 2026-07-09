@@ -1,0 +1,23 @@
+{
+  "name": "homepage-autonomous-agent-skills",
+  "version": "1.0.0",
+  "description": "CODEX, Claude Code, ANTIGRAPTY용 성과 중심 홈페이지 제작 자동화 스킬",
+  "skills": [
+    {
+      "path": "skills/codex-homepage-skill",
+      "target": "CODEX",
+      "name": "CODEX Homepage Autonomous Skill"
+    },
+    {
+      "path": "skills/claude-code-homepage-skill",
+      "target": "Claude Code",
+      "name": "Claude Code Homepage Autonomous Skill"
+    },
+    {
+      "path": "skills/antigrapty-homepage-skill",
+      "target": "ANTIGRAPTY",
+      "name": "ANTIGRAPTY Homepage Autonomous Skill"
+    }
+  ],
+  "validation": "python scripts/validate_repository.py"
+}

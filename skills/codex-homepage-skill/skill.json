@@ -1,0 +1,18 @@
+{
+  "name": "codex-homepage-skill",
+  "version": "1.0.0",
+  "target": "CODEX",
+  "description": "CODEX 계열 코딩 에이전트용 자율 홈페이지 제작·검증·확장 스킬",
+  "language": "ko",
+  "tags": [
+    "homepage",
+    "landing-page",
+    "agent",
+    "validation-loop",
+    "autonomous-workflow"
+  ],
+  "entry": "SKILL.md",
+  "start_prompt": "START_PROMPT.md",
+  "defaults": "DEFAULTS.md",
+  "validation_harness": "VALIDATION_HARNESS.md"
+}
